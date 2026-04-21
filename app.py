@@ -7,7 +7,7 @@ genai.configure(api_key=os.environ["GOOGLE_API_KEY"])
 
 # 2. Set the System Prompt natively in the model
 model = genai.GenerativeModel(
-    model_name="gemini-1.5-flash",
+    model_name="gemini-3-flash-preview",
     system_instruction="You are a helpful coding assistant. Keep answers brief."
 )
 
